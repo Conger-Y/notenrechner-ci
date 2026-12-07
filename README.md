@@ -17,3 +17,5 @@ npm run typecheck
 npm run lint
 npm test
 ```
+![CI](https://github.com/Conger-Y/notenrechner-ci/actions/workflows/ci.yml/badge.svg)
+```
