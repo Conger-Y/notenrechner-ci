@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { gewichteterSchnitt, istBestanden, notenstufe } from "../src/notenrechner";
 
 import { gewichteterSchnitt, istBestanden } from "../src/notenrechner";
 
